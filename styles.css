@@ -219,12 +219,12 @@ a:hover { color: var(--accent); }
 .cta {
   display: inline-flex; align-items: center; justify-content: center; gap: .5em;
   width: min(100%, 440px); padding: 1rem 1.4rem; border-radius: 999px;
-  background: linear-gradient(180deg, #d97a28, #b85f15); color: #fff;
+  background: #0074E9; color: #ffffff;
   font-weight: 800; font-size: 1.04rem; letter-spacing: -.01em; text-decoration: none;
-  box-shadow: 0 10px 22px rgba(180, 95, 20, .28);
-  transition: transform .15s ease, box-shadow .15s ease;
+  box-shadow: 0 4px 12px rgba(0, 116, 233, 0.25);
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease;
 }
-.cta:hover { color: #fff; transform: translateY(-2px); box-shadow: 0 14px 26px rgba(180, 95, 20, .34); }
+.cta:hover { color: #ffffff; background: #005DC1; transform: translateY(-2px); box-shadow: 0 8px 18px rgba(0, 116, 233, 0.32); }
 .cta:active { transform: translateY(0); }
 
 /* 한 줄 정리 뒤 본문 마지막 사진 */
