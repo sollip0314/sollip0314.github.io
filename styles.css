@@ -230,6 +230,14 @@ a:hover { color: var(--accent); }
 /* 한 줄 정리 뒤 본문 마지막 사진 */
 .post-body figure.figure-last { margin-bottom: 2.4rem; }
 
+/* 초간단 후기 (모바일 한 화면) */
+.affiliate-notice.notice-tight { margin: 1.2rem 0 1.1rem; }
+.post-body.simple { line-height: 1.6; }
+.post-body.simple h2 { margin: .4rem 0 .55rem; font-size: 1.3rem; }
+.post-body.simple .simple-list { list-style: none; margin: 0 0 .9rem; padding: 0; }
+.post-body.simple .simple-list li { margin: .28rem 0; font-size: 1.08rem; line-height: 1.55; }
+.post-body.simple .cta-wrap { margin: 1rem 0 1.7rem; }
+
 /* 주문 정보 박스 */
 .order-info {
   margin: 1.5rem 0 2rem; padding: 1.2rem 1.3rem;
