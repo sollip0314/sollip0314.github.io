@@ -213,6 +213,7 @@ a:hover { color: var(--accent); }
 }
 .review h2 { margin: 0 0 .6rem; padding: 0; border: 0; font-size: 1.18rem; letter-spacing: -.02em; }
 .review p { margin: .75rem 0; font-size: 1rem; line-height: 1.8; }
+.review .review-note { margin: .2rem 0 .4rem; color: var(--muted); font-size: .84rem; line-height: 1.6; }
 
 .cta-wrap { margin: 1.8rem 0 2.6rem; text-align: center; }
 .cta {
